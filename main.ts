@@ -10,23 +10,25 @@
 // exactly one sentence, carries no leading or trailing white space,
 // and holds no newline.
 //
-// The joke: a good deed curdles into rubbernecking. The speaker stops
-// to help a stranger parallel park — generous, believable — and then
-// stays, not to help, but to watch him fail seven times. The number
-// makes it specific, the confession makes it honest, and the turn from
-// helper to spectator is where the laugh lands. Nothing in the field
-// of 40 published entries says anything like it: "parallel park"
-// appears in none of them, no entry involves watching a stranger fail
-// at parking, and beyond the generic "Sorry I'm late" opener the line
-// shares no 4-word shingle with any published entry. The crowded
-// tropes — geese, goats, cats on snooze buttons, GPS recalculating,
-// hearses, bus drivers buying breakfast — are all left alone.
+// The joke: a mundane thing escalates overnight. A spider builds a
+// web across the front door — a real, specific, small disaster —
+// and the speaker treats the web as somebody's living room and
+// refuses to walk through it. The turn is the reframing: the web is
+// not an obstacle, it is a room, and barging through a stranger's
+// living room would be rude. Nothing in the field of 370 published
+// entry texts says anything like it: "spider", "web" and "living
+// room" appear in none of them, and beyond the generic "Sorry I'm
+// late" opener the line shares no 4-word shingle with any published
+// entry. The crowded tropes — hearses and funeral processions,
+// alarms, lifts stalling between floors, buses, cats on keys, GPS
+// reroutes, geese claiming pavements, neighbours, parallel parking,
+// watching a stranger fail — are all left alone.
 
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const EXCUSE =
-  "Sorry I'm late — I stopped to help a stranger parallel park and stayed to watch him fail seven times.";
+  "Sorry I'm late — a spider built a web across my front door overnight, and I refused to walk through somebody's living room.";
 
 const MIN_CHARS = 1;
 const MAX_CHARS = 140;
